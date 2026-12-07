@@ -1,6 +1,6 @@
 cask "binone" do
-  version "0.5.2"
-  sha256 "71e87713c155c2ae282cf3d655b42c38426fc9c3aedd5db36ab7950f2bd30781"
+  version "0.5.3"
+  sha256 "423ddf798f3d09680cfc5f7ef889d23fd3b19129a811c39d4096556c1b39769d"
 
   url "https://github.com/unagents/binone/releases/download/v#{version}/binone_#{version}_aarch64.dmg"
   name "binone"
